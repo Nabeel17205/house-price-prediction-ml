@@ -1,0 +1,51 @@
+feature,coefficient
+cat__city_Collin County,94704.58914133982
+cat__city_Midland,80541.57799316326
+cat__city_Fort Bend,79211.6606122046
+cat__city_South Padre Island,77627.89786101758
+cat__city_Montgomery County,69550.06481035396
+cat__city_Austin,65308.97822539597
+cat__city_Galveston,61639.95440573737
+cat__city_Denton County,61339.74225336263
+cat__city_NE Tarrant County,60926.09427584929
+cat__city_Kerrville,59219.948164551875
+cat__city_Bay Area,46379.84062707112
+cat__city_San Marcos,43348.27797579073
+cat__city_Bryan-College Station,42208.38740233762
+cat__city_Irving,40280.095172976704
+cat__city_Tyler,31168.210941978854
+cat__city_Corpus Christi,28072.46573157579
+cat__city_Arlington,27289.55129288397
+cat__city_San Antonio,26601.21278933024
+cat__city_Odessa,26594.913218144164
+cat__city_Laredo,26506.38492089623
+cat__city_Dallas,24606.36584994979
+cat__city_Victoria,21061.078149075434
+cat__city_Nacogdoches,19540.187995398366
+cat__city_El Paso,18692.12547059211
+cat__city_Brazoria County,18118.67269083227
+cat__city_Beaumont,17758.497874756922
+num__year,17635.872715114412
+cat__city_Longview-Marshall,17214.658136820857
+cat__city_Amarillo,16339.274577492984
+cat__city_Temple-Belton,14706.809965152295
+num__sales,13067.907447725132
+cat__city_Waco,11945.712663420123
+cat__city_Paris,-11558.759981498688
+cat__city_Killeen-Fort Hood,9924.977335164314
+cat__city_San Angelo,8719.417922822942
+cat__city_Fort Worth,8704.045065014998
+cat__city_Garland,8292.625632631829
+cat__city_Lufkin,7687.921095062361
+cat__city_Lubbock,6869.078206403187
+cat__city_McAllen,6578.698717227808
+cat__city_Wichita Falls,-4696.719946039256
+cat__city_Harlingen,-3493.7132390643824
+cat__city_Houston,3184.5162410927796
+num__listings,-2843.6419662152784
+num__inventory,-2734.5376813724997
+num__month,2099.332656841417
+cat__city_Sherman-Denison,-1714.7928051125898
+cat__city_Port Arthur,236.72946798832422
+cat__city_Texarkana,-31.048480614299464
+cat__city_Brownsville,-19.224462652530757
